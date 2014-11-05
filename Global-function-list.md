@@ -4,5 +4,5 @@
 
 Uses Bitwig's native tap tempo algorithm.
 
-* Studio [Tap] 
-* MK2 [Tempo]
+* Studio [`Tap`] 
+* MK2 [`Tempo`]
