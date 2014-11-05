@@ -5,7 +5,8 @@
 Uses Bitwig's native tap tempo algorithm.
 
 * Studio [`TAP`] 
-* MK2 [`SHIFT + NOTE REPEAT`]
+* MK2 [`SHIFT + NOTE_REPEAT`]
+* MikroMK2 [`SHIFT + NOTE_REPEAT`]
 
 ## Tempo
 
@@ -13,16 +14,19 @@ Change tempo 1 bpm increments.
 
 * Studio [`TAP press + JOGWHEEL`] 
 * MK2 [`TEMPO press + JOGWHEEL`]
+* MikroMK2 [`NOTE_REPEAT press + JOGWHEEL`]
 
 Change tempo 100th bpm incrments.
 
 * Studio [`SHIFT + TAP press + JOGWHEEL`] 
 * MK2 [`SHIFT + TEMPO press + JOGWHEEL`]
+* MikroMK2 [`SHIFT + NOTE_REPEAT press + JOGWHEEL`]
 
 Shows tempo indicator in Maschine display.
 
 * Studio [`TAP longpress`]
 * MK2 [`TEMPO longpress`]
+* MikroMK2  N/a
 
 ## Metronome
 
@@ -30,16 +34,19 @@ Toggles the metronome on/off.
 
 * Studio [`METRO`] 
 * MK2 [`SHIFT + PLAY`]
+* MikroMK2 [`SHIFT + PLAY`]
 
 Toggles metronome ticks on/off.
 
 * Studio [`SHIFT + METRO`] 
 * MK2 [`SELECT + PLAY`]
+* MikroMK2 [`SELECT + PLAY`]
 
 Set metronome volume.
 
 * Studio [`METRO press + JOGWHEEL turn`] 
 * MK2 [`N/A yet`]
+* MikroMK2 [`N/A yet`]
 
 # Transport Control
 
@@ -49,6 +56,7 @@ Plays the transport.
 
 * Studio [`PLAY`] 
 * MK2 [`PLAY`]
+* MikroMK2 [`PLAY`]
 
 Stops and rewinds the transpot play head to 0.
 
@@ -56,6 +64,7 @@ Stops and rewinds the transpot play head to 0.
 
 * Studio [`PLAY doubletap`] N/A
 * MK2 [`PLAY doubletap`] N/A
+* MikroMK2 [`PLAY doubletap`] N/A
 
 ## Restart
 
@@ -63,16 +72,19 @@ Rewinds the transport play head to 0 and starts the transport.
 
 * Studio [`RESTART`] 
 * MK2 [`RESTART`]
+* MikroMK2 [`RESTART`]
 
 Rewinds the transport play head to 0 and stops the transport.
 
 * Studio [`SELECT + RESTART`] 
 * MK2 [`SELECT + RESTART`]
+* MikroMK2 [`SELECT + RESTART`]
 
 Toggles the enabled state of the arranger loop in Bitwig Studio.
 
 * Studio [`SHIFT + RESTART`] 
 * MK2 [`SHIFT + RESTART`]
+* MikroMK2 [`SHIFT + RESTART`]
 
 ## Record
 
@@ -80,8 +92,10 @@ Starts recording in the Bitwig Studio arranger transport.
 
 * Studio [`RECORD`] 
 * MK2 [`RECORD`]
+* MikroMK2 [`RECORD`]
 
 Toggles clip launcher overdubbing in Bitwig Studio.
 
 * Studio [`SHIFT + RECORD`] 
 * MK2 [`SHIFT + RECORD`]
+* MikroMK2 [`SHIFT + RECORD`]
