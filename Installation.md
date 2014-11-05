@@ -2,9 +2,10 @@
 2. Move the folder in the following location depending on your OS:
       * Windows	%USERPROFILE%\Documents\Bitwig Studio\ControllerScripts\
       * Mac and Linux	~/Documents/Bitwig Studio/Controller Scripts/
-3. Start Bitwig Studio and open the Preferences dialog and select the Controller Tab.
-4. Select *Add controller manually* and choose *Native Instruments-> Maschine Studio, Maschine MK2 or Maschine MikroMK2*.
-5. Make sure that for MIDI in- and output the 2nd port is selected;
+3. Locate the correct template file for your controller in the `controller-editor` folder, load that in your NI Controller Editor for use in Bitwig.
+4. Start Bitwig Studio and open the Preferences dialog and select the Controller Tab.
+5. Select *Add controller manually* and choose *Native Instruments-> Maschine Studio, Maschine MK2 or Maschine MikroMK2*.
+6. Make sure that for MIDI in- and output the 2nd port is selected;
   * Windows; Maschine Studio In
   * Windows; Maschine MK2 In
   * Windows; Maschine Mikro MK2 In
