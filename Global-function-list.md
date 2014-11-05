@@ -1,3 +1,13 @@
+# Navigation Controls
+
+## Tracks
+
+Select tracks.
+
+* Studio [`<`] or [`>'] Function arrows under JogWheel 
+* MK2 [`<`] or [`>'] Step arrows
+* MikroMK2 [`<`] or [`>'] Step arrows
+
 # Tempo Controls
 
 ## Tap Tempo
