@@ -24,7 +24,7 @@ Set metronome volume.
 * Studio [`METRO press + JOGWHEEL turn`] 
 * MK2 [`N/A yet`]
 
- Change tempo 1 bpm increments.
+Change tempo 1 bpm increments.
 
 * Studio [`TAP press + JOGWHEEL`] 
 * MK2 [`TEMPO press + JOGWHEEL`]
