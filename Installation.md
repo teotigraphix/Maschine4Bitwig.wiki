@@ -5,9 +5,9 @@
 3. Start Bitwig Studio and open the Preferences dialog and select the Controller Tab.
 4. Select *Add controller manually* and choose *Native Instruments-> Maschine Studio, Maschine MK2 or Maschine MikroMK2*.
 5. Make sure that for MIDI in- and output the 2nd port is selected;
-- Windows; Maschine Studio In
-- Windows; Maschine MK2 In
-- Windows; Maschine Mikro MK2 In
-- Windows; Maschine Studio Out
-- Windows; Maschine MK2 Out
-- Windows; Maschine Mikro MK2 Out
+  * Windows; Maschine Studio In
+  * Windows; Maschine MK2 In
+  * Windows; Maschine Mikro MK2 In
+  * Windows; Maschine Studio Out
+  * Windows; Maschine MK2 Out
+  * Windows; Maschine Mikro MK2 Out
