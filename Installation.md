@@ -1,0 +1,13 @@
+1. Extract the ZIP file and make sure that the folder structure is extracted too. You must end up with one folder containing a lot of js files.
+2. Move the folder in the following location depending on your OS:
+      * Windows	%USERPROFILE%\Documents\Bitwig Studio\ControllerScripts\
+      * Mac and Linux	~/Documents/Bitwig Studio/Controller Scripts/
+3. Start Bitwig Studio and open the Preferences dialog and select the Controller Tab.
+4. Select *Add controller manually* and choose *Native Instruments-> Maschine Studio, Maschine MK2 or Maschine MikroMK2*.
+5. Make sure that for MIDI in- and output the 2nd port is selected;
+- Windows; Maschine Studio In
+- Windows; Maschine MK2 In
+- Windows; Maschine Mikro MK2 In
+- Windows; Maschine Studio Out
+- Windows; Maschine MK2 Out
+- Windows; Maschine Mikro MK2 Out
