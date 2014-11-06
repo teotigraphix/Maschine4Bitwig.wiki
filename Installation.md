@@ -1,3 +1,5 @@
+**Note:** Currently as of 11-05-2014, Bitwig Studio 1.1 beta is required to run these scripts, once 1.1 is released version 1.1+ will work.
+
 1. Extract the ZIP file and make sure that the folder structure is extracted too. You must end up with one folder containing a lot of js files.
 2. Move the folder in the following location depending on your OS:
       * Windows	%USERPROFILE%\Documents\Bitwig Studio\ControllerScripts\
