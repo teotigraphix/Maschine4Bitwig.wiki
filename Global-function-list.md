@@ -6,12 +6,20 @@ Since the **Shift** button on Maschine is low level and not accessible to send/r
 * MK2 = [`ENTER`]
 * MikroMK2 = [`MAIN`]
 
+# Play View Controls ([PAD_MODE])
+
+Octave Up/Down.
+
+* Studio = [`SHIFT + C/G`]
+* MK2 = [`SHIFT + C/G`]
+* MikroMK2 = [N/A] *Not implemented**
+
 # Mode Controls
 
 Allows the 16 pads to be used in selecting the current mode.
 * The current mode's pad is blue and has a '>' in front of the bank name.
 
-* Studio [`NAVIGATE press`] 
+* Studio [`NAVIGATE press`]
 * MK2 [`NAVIGATE press`]
 * MikroMK2 [`NAVIGATE press`]
 
