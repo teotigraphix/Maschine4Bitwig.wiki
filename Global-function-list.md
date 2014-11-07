@@ -14,7 +14,7 @@ Select tracks in Arranger Play View (PADE_MODE). Up/Down scroll through tracks.
 
 * Studio = [`C/G`]
 * MK2 = [`C/G`]
-* MikroMK2 = [C/G]
+* MikroMK2 = [`C/G`]
 
 Select tracks.
 
