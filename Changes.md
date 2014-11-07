@@ -3,6 +3,8 @@
   * Added [`F1`] mute track
   * Added [`F2`] solo track
   * Added 3 visible track send encoders (6-8 encoders)
+* Added [`MUTE press`] MuteMode bottom 8 pads mute/unmute tracks, puts controller into temp VolumeMode
+* Added [`SOLO press`] SoloMode bottom 8 pads solo/unsolo tracks, puts controller into temp VolumeMode
 
 # 0.1.1 [11-07-2014]
 * Added [`SHIFT + C/G`] In PlayView (PAD_MODE) octave up/down.
