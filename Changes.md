@@ -1,4 +1,5 @@
 # 0.1.2 [Unreleased]
+* Fixed Maschine Studio template, pads were not sending poly pressure on release.
 * TrackMode updates
   * Added [`F1`] mute track
   * Added [`F2`] solo track
