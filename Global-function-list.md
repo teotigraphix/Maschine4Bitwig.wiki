@@ -6,6 +6,22 @@ Since the **Shift** button on Maschine is low level and not accessible to send/r
 * MK2 = [`ENTER`]
 * MikroMK2 = [`MAIN`]
 
+# Navigation Controls
+
+## Tracks
+
+Select tracks in Arranger Play View (PADE_MODE). Up/Down scroll through tracks.
+
+* Studio = [`C/G`]
+* MK2 = [`C/G`]
+* MikroMK2 = [C/G]
+
+Select tracks.
+
+* Studio [`<`] or [`>`] Function arrows under JogWheel 
+* MK2 [`<`] or [`>`] Step arrows
+* MikroMK2 [`<`] or [`>`] Step arrows
+
 # Play View Controls ([PAD_MODE])
 
 Octave Up/Down.
@@ -63,16 +79,6 @@ When in Device Mode changes parameter pages (next/previous) of the current param
 * Studio [`SHIFT + JogWheel`] 
 * MK2 [`SHIFT + JogWheel`]
 * MikroMK2 [`SHIFT + JogWheel`]
-
-# Navigation Controls
-
-## Tracks
-
-Select tracks.
-
-* Studio [`<`] or [`>`] Function arrows under JogWheel 
-* MK2 [`<`] or [`>`] Step arrows
-* MikroMK2 [`<`] or [`>`] Step arrows
 
 # Tempo Controls
 
