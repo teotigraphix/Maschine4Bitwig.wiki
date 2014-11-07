@@ -1,3 +1,8 @@
+# 0.1.2 [Unreleased]
+* TrackMode updates
+  * Added F1 mute track
+  * Added F2 solo track
+  * Added 3 visible track send encoders (6-8 encoders)
 
 # 0.1.1 [11-07-2014]
 * Added [`SHIFT + C/G`] In PlayView (PAD_MODE) octave up/down.
