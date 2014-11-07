@@ -1,11 +1,39 @@
 # Shift Assignments
 
-Since the **Shift** button on Maschine is low level and not accessible to send/recieve external MIDI events, all [`SHIFT`] references below correspond to the following;
+Since the **Shift** button on Maschine is low level and not accessible to send/receive external MIDI events, all [`SHIFT`] references below correspond to the following;
 
 * Studio = [`ENTER`]
 * MK2 = [`ENTER`]
 * MikroMK2 = [`MAIN`]
 
+# Mode Controls
+
+Allows the 16 pads to be used in selecting the current mode.
+* The current mode's pad is blue and has a '>' in front of the bank name.
+
+* Studio [`NAVIGATE longpress`] 
+* MK2 [`NAVIGATE longpress`]
+* MikroMK2 [`NAVIGATE longpress`]
+
+# Parameter Controls
+
+## Parameter Banks
+
+When in Device Mode allows the selection of the **Device**, **Common**, **Envelope**, **Direct**, **Macro**, **Modulation** and **User** parameter banks using the top **F** function buttons (1-7).
+
+When in this selection mode, **F8** will enable/disable the current device.
+
+* Studio [`SELECT`] 
+* MK2 [`SELECT`]
+* MikroMK2 [`SELECT`]
+
+## Parameter Pages
+
+When in Device Mode changes parameter pages (next/previous) of the current parameter bank. This display updates with the name of the current page as the jog wheel scrolls through each page.
+
+* Studio [`SHIFT + JogWheel`] 
+* MK2 [`SHIFT + JogWheel`]
+* MikroMK2 [`SHIFT + JogWheel`]
 
 # Navigation Controls
 
