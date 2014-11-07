@@ -1,2 +1,30 @@
-# 0.01 [11-05-2014]
+
+# 0.1.1 [11-07-2014]
+* Added [`SHIFT + C/G`] In PlayView (PAD_MODE) octave up/down.
+* Added [`NAVIGATE press`] Allows the 16 pads to be used in selecting the current mode.
+* Added [`SELECT`] When in DeviceMode, selects the current parameter bank.
+* Added [`SHIFT + JogWheel`] When in DeviceMode, scrolls forward/reverse through parameter pages of the selected parameter bank.
+* Added 16 new modes accessed with [`Navigate`]
+- 16 new Modes by pressing [Navigate] and hold, select the Pad to select the mode;
+Modes
+- **Device** - Uses the 8 encoders for parameter values.
+- **Track** - Adjust the selected Track Volume, Pane, CrossFader, EFX Sends.
+- **Volume** - Adjust the current bank's 8 track volumes.
+- **Pan** -  Adjust the current bank's 8 track pans.
+- **Send 1** -  Adjust the current bank's 8 track send 1.
+- **Send 2** -  Adjust the current bank's 8 track send 2.
+- **Send 3** -  Adjust the current bank's 8 track send 3.
+- **Send 4** -  Adjust the current bank's 8 track send 4.
+- **Scales** - Adjust the current Scale, current Key, whether chromatic or inkey (F8)
+  - to change top key (C, G, D, A, E, B) press (F2 - F7) for the bottom keys, press [SHIFT + F2-F7]
+  * **NOTE** I need to hook up the knobs for these changes, coming soon.
+- **Scale** Layout Change to 4th, 3rd layouts etc (Push like)
+- **Clip** - Adjust the currently selected clip's Play start, Play end, Loop start, Loop end, Loop on/off, shuffle and accent percentage.
+- **Cross Fade** Switch from A, Both, B settings.
+- **Master** - Adjust Master track's Volume and Pan
+- **Groove** - Adjust Global Groove Shuffle rate, Shuffle amount, Accent rate, Accent amount, Global percentage, enable/disable global groove.
+- **Frame** - Switch between Bitwig's UI elements Arrange, Mix, Edit, Note edit, Automation, Device, Mixer, Full screen; Toggles - Markers, Sequencer follow, Track height, Clip Launcher, Crossfade, FX, I/O and Large meters
+- **Accent** - Set the accent of the pads.
+
+# 0.1.0 [11-05-2014]
 * Initial release.
