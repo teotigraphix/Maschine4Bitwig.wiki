@@ -1,4 +1,22 @@
-# 0.1.2 [Unreleased]
+# 0.1.3 [Unreleased]
+* Add [`SCENE + PAD`] In SceneView Stops scene track clip.
+* Add MK2, Mikro [`SAMPLING`] Toggles through **Arrange**, **Mix** and **Edit** perspectives.
+* Add Studio [`ARRANGE`] Sets panel layout **Arrange**.
+* Add Studio [`MIX`] Sets panel layout **Mix**.
+* Add Studio [`SAMPLING`] Sets panel layout **Eidt**.
+* Add [`<`] or [`>`] Selects devices when in Device mode, else they select tracks in the track bank.
+* SceneView additions
+  * [`C`] scroll scene bank up.
+  * [`G`] scroll scene bank down.
+  * [`F`] scroll track bank previous one track.
+  * [`H`] scroll track bank next one track.
+* PlayView additions
+  * [`C`] Application arrow Up.
+  * [`SHIFT + C`] Application arrow Left.
+  * [`G`] Application arrow Down.
+  * [`SHIFT + G`] Application arrow Right.
+  * [`F`] scroll track bank previous(left/up) one track.
+  * [`H`] scroll track bank next(right/down) one track.
 * Fixed Maschine Studio template, pads were not sending poly pressure on release.
 * TrackMode updates
   * Added [`F1`] mute track
