@@ -1,4 +1,6 @@
 # 0.1.3 [Unreleased]
+* Added; SceneView now render's clips in Bitwig Studio color scheme.
+* Added [`SCENE + PAD 1-16`] In SceneView, stops playing scene clip.
 * Updated [`SOLO press`] Sets track monitor using [`PAD 9-16`], sets solo using [`PAD 1-8`].
   * Current track for both monitor and solo groups are shown as blue pad disengaged or bright green/yellow pad if state engaged.
 * Updated [`MUTE press`] Sets track record arm using [`PAD 9-16`], sets mute using [`PAD 1-8`].
