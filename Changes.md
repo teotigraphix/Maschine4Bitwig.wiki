@@ -1,6 +1,6 @@
 # 0.1.3 [Unreleased]
-* Add PresetMode [`BROWSE`] In DeviceMode, pressing [BROWSE] will allow preset selection of selected Device.
-  * Pressing [BROWSE] while in PresetMode will switch back to DeviceMode.
+* Add PresetMode [`BROWSE`] In DeviceMode, pressing [`BROWSE`] will allow preset selection of selected Device.
+  * Pressing [`BROWSE`] while in PresetMode will switch back to DeviceMode.
   * [`F3`] or [`Encoder3`] Previous preset category.
   * [`F4`] or [`Encoder4`] Next preset category.
   * [`F5`] or [`Encoder5`] Previous preset creator.
