@@ -1,4 +1,5 @@
 # 0.1.3 [Unreleased]
+* ReAdded: [`Select`] In DeviceMode, selects the parameter banks.
 * Added; SceneView now render's clips in Bitwig Studio color scheme.
 * Added [`SCENE + PAD 1-16`] In SceneView, stops playing scene clip.
 * Updated [`SOLO press`] Sets track monitor using [`PAD 9-16`], sets solo using [`PAD 1-8`].
