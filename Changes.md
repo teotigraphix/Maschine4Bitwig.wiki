@@ -1,4 +1,5 @@
 # 0.1.3 [Unreleased]
+* Removed crossfader from TrackMode, added a send to make 4 sends
 * Added [`GROUP A`] assigned to MK1 as [`SHIFT`].
 * Added [`F3`] In TrackMode, toggles record arm for the current track.
 * Fix: D Group button crashed controller because it was accessing a view that doesn't exist.
