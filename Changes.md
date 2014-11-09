@@ -1,4 +1,5 @@
 # 0.1.3 [Unreleased]
+* Added [`F3`] In TrackMode, toggles record arm for the current track.
 * Fix: D Group button crashed controller because it was accessing a view that doesn't exist.
 * Fix: Some MK1 buttons were in Toggle instead of Gate.
 * Fix: MK2 controller template pad 16 was in Toggle instead of Gate.
