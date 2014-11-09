@@ -1,4 +1,6 @@
 # 0.1.3 [Unreleased]
+* Updated [`SOLO press`] Sets track monitor using [`PAD 9-16`], sets solo using [`PAD 1-8`].
+  * Current track for both monitor and solo groups are shown as blue pad disengaged or bright green/yellow pad if state engaged.
 * Updated [`MUTE press`] Sets track record arm using [`PAD 9-16`], sets mute using [`PAD 1-8`].
   * Current track for both mute and recarm groups are shown as blue pad disengaged or bright red/green pad if state engaged.
 * Added [`AUTO`] Enable Arranger automation write.
