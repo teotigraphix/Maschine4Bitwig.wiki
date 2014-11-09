@@ -1,3 +1,5 @@
+**NOTE: I am not updating this page until more stable, look at the Changes Wiki page to see all the new functions added.**
+
 # Shift Assignments
 
 Since the **Shift** button on Maschine is low level and not accessible to send/receive external MIDI events, all [`SHIFT`] references below correspond to the following;
