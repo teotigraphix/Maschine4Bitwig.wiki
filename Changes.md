@@ -1,4 +1,12 @@
 # 0.1.3 [Unreleased]
+* Added [`AUTO`] Enable Arranger automation write.
+* Added [`SHIFT + AUTO`] Enable Clip launcher automation write.
+* Added [`SELECT + AUTO`] Reset automation overrides.
+* Added [`SELECT + <`] In DeviceMode, pages parameter page previous.
+* Added [`SELECT + >`] In DeviceMode, pages parameter page next.
+* Added [`SELECT press`] In DeviceMode, displays the selected parameter page notification.
+* Changed; [`SELECT + JogWheel`] is now In DeviceMode, pages parameter page previous/next.
+* Added [`SELECT + JogWheel`] In PresetMode, pages presets  page next.
 * Add PresetMode [`BROWSE`] In DeviceMode, pressing [`BROWSE`] will allow preset selection of selected Device.
   * Pressing [`BROWSE`] while in PresetMode will switch back to DeviceMode.
   * [`F3`] or [`Encoder3`] Previous preset category.
