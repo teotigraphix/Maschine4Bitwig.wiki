@@ -1,4 +1,14 @@
 # 0.1.3 [Unreleased]
+* Add PresetMode [`BROWSE`] In DeviceMode, pressing [BROWSE] will allow preset selection of selected Device.
+  * Pressing [BROWSE] while in PresetMode will switch back to DeviceMode.
+  * [`F3`] or [`Encoder3`] Previous preset category.
+  * [`F4`] or [`Encoder4`] Next preset category.
+  * [`F5`] or [`Encoder5`] Previous preset creator.
+  * [`F6`] or [`Encoder6`] Next preset creator.
+  * [`F7`] or [`Encoder7`] Previous preset.
+  * [`F8`] or [`Encoder8`] Next preset.
+* Add [`<`] In PresetMode navigates to previous device.
+* Add [`>`] In PresetMode navigates to next device.
 * Add [`SCENE + PAD`] In SceneView Stops scene track clip.
 * Add MK2, Mikro [`SAMPLING`] Toggles through **Arrange**, **Mix** and **Edit** perspectives.
 * Add Studio [`ARRANGE`] Sets panel layout **Arrange**.
