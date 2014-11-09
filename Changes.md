@@ -1,4 +1,5 @@
 # 0.1.3 [Unreleased]
+* Fix: MK2 controller template pad 16 was in Toggle instead of Gate.
 * ReAdded: [`Select`] In DeviceMode, selects the parameter banks.
 * Added; SceneView now render's clips in Bitwig Studio color scheme.
 * Added [`SCENE + PAD 1-16`] In SceneView, stops playing scene clip.
