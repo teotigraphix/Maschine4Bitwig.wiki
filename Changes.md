@@ -1,4 +1,5 @@
 # 0.1.3 [Unreleased]
+* Moved Controller Preferences to Per-Project basis in the I/O Panel (accent, scales etc.)
 * Added [`Pattern`] DrumView, play Bitwig's DrumMachine.
 * Added PlayView, notes in note lanes light up pads when playing.
 * Fix : MK1 template had encoder value 2 where 3 is needed.
