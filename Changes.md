@@ -1,4 +1,6 @@
 # 0.1.3 [Unreleased]
+* Changed; [`REC`] Arrange perspective, arranger record toggle, if in Mix or Edit perspective, toggle launcher overdub.
+* Changed; [`SHIFT + REC`] Arrange perspective,toggle launcher overdub if in Mix or Edit, arranger record toggle.
 * Moved Controller Preferences to Per-Project basis in the I/O Panel (accent, scales etc.)
 * Added [`Pattern`] DrumView, play Bitwig's DrumMachine.
 * Added PlayView, notes in note lanes light up pads when playing.
