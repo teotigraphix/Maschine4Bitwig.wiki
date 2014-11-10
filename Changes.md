@@ -1,4 +1,6 @@
 # 0.1.3 [Unreleased]
+* Added [`Pattern`] DrumView, play Bitwig's DrumMachine.
+* Added PlayView, notes in note lanes light up pads when playing.
 * Fix : MK1 template had encoder value 2 where 3 is needed.
 * Removed crossfader from TrackMode, added a send to make 4 sends
 * Added [`GROUP A`] assigned to MK1 as [`SHIFT`].
