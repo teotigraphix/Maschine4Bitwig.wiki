@@ -1,4 +1,8 @@
 # 0.1.3 [Unreleased]
+* Fixed [`<`] and [`>`] Device select navigation for all Device bank/page releated modes.
+* Changed [`SHIFT + <`] and [`SHIFT + '>'] Now in DeviceMode, pages device pages.
+* Changed [`SHIFT + JogWheel`] Now in DeviceMode, pages device pages.
+* Changed [`SHIFT + JogWheel`] Now in PresetMode, pages device presets.
 * Added Config option to enable/disable Mode change display notifications on the controller.
 * Changed; [`SELECT press`] In DeviceMode or DeviceBank modes, selection is temporary.
 * Added Project configuration 'Pad Track Coloring', enabled, colors the PlayView, DrumView pads with track color and white octave pad, disabled, default white and blue octave coloring.
