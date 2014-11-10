@@ -1,4 +1,5 @@
 # 0.1.3 [Unreleased]
+* Changed; [`SELECT press`] In DeviceMode or DeviceBank modes, selection is temporary.
 * Added Project configuration 'Pad Track Coloring', enabled, colors the PlayView, DrumView pads with track color and white octave pad, disabled, default white and blue octave coloring.
 * Changed; [`AUTO`] Arrange perspective, arranger automation toggle, if in Mix or Edit perspective, toggle laucher automation.
 * Changed; [`SHIFT + AUTO`] Arrange perspective,toggle laucher automation if in Mix or Edit, arranger automation toggle.
