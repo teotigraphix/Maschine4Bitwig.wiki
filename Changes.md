@@ -1,4 +1,5 @@
 # 0.1.3 [Unreleased]
+* Fixed Chromatic toggle in prefs not synced to UI Issue #4
 * Improve Implement correct update Arrow states dim disabled arrows, fully lit enabled
 * Improve Studio, light the correct panel layout button.
 * Improve In DrumView, pads are now colored with Bitwig assigned colors.
