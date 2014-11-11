@@ -1,4 +1,6 @@
 # 0.1.4 [alpha]
+* Fixed AccentMode, [`ENCODER9`] sets fixed accent value and [`F8`] toggles fixed accent on/off.
+* Fixed MK1 JogWheel, confirmed. Missing internal jogwheel call.
 * Added Studio [`STEP_MODE`], MK1, MK2 [`STEP`] StepSequencerView first prototype.
 * Added [`SELECT press`] In StepSequencerView, will select that drum channel that is being edited in the step sequencer.
 
