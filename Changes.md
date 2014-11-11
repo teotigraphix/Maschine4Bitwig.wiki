@@ -1,3 +1,7 @@
+# 0.1.4 [alpha]
+* Added Studio [`STEP_MODE`], MK1, MK2 [`STEP`] StepSequencerView first prototype.
+* Added [`SELECT press`] In StepSequencerView, will select that drum channel that is being edited in the step sequencer.
+
 # 0.1.3 [11-11-2014]
 * Fixed startup bug with Default Device Bank not starting on the correct selection.
 * Added config for default device mode in project config Issue #7 
