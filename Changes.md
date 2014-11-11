@@ -1,4 +1,9 @@
 # 0.1.3 [Unreleased]
+* Improve Implement correct update Arrow states dim disabled arrows, fully lit enabled
+* Improve Studio, light the correct panel layout button.
+* Improve In DrumView, pads are now colored with Bitwig assigned colors.
+* Fixed TrackMode sends incorrect index. Issue #6
+* Fixed [`SELECT`] issue with conflicting modes/views
 * Fixed MK2 [`GRID`] had wrong CC assignment.
 * Fixed [`<`] and [`>`] Device select navigation for all Device bank/page releated modes.
 * Changed [`SHIFT + <`] and [`SHIFT + '>'] Now in DeviceMode, pages device pages.
