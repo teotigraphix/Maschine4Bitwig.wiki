@@ -1,4 +1,5 @@
 # 0.1.3 [Unreleased]
+* Fixed MK2 [GRID] had wrong CC assignment.
 * Fixed [`<`] and [`>`] Device select navigation for all Device bank/page releated modes.
 * Changed [`SHIFT + <`] and [`SHIFT + '>'] Now in DeviceMode, pages device pages.
 * Changed [`SHIFT + JogWheel`] Now in DeviceMode, pages device pages.
