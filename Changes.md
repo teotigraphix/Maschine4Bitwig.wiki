@@ -1,4 +1,5 @@
-# 0.1.3 [Unreleased]
+# 0.1.3 [11-11-2014]
+* Fixed startup bug with Default Device Bank not starting on the correct selection.
 * Added config for default device mode in project config Issue #7 
 * Fixed Chromatic toggle in prefs not synced to UI Issue #4
 * Improve Implement correct update Arrow states dim disabled arrows, fully lit enabled
