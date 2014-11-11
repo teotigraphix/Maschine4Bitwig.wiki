@@ -1,4 +1,5 @@
 # 0.1.3 [Unreleased]
+* Added config for default device mode in project config Issue #7 
 * Fixed Chromatic toggle in prefs not synced to UI Issue #4
 * Improve Implement correct update Arrow states dim disabled arrows, fully lit enabled
 * Improve Studio, light the correct panel layout button.
@@ -6,7 +7,7 @@
 * Fixed TrackMode sends incorrect index. Issue #6
 * Fixed [`SELECT`] issue with conflicting modes/views
 * Fixed MK2 [`GRID`] had wrong CC assignment.
-* Fixed [`<`] and [`>`] Device select navigation for all Device bank/page releated modes.
+* Fixed [`<`] and [`>`] Device select navigation for all Device bank/page related modes.
 * Changed [`SHIFT + <`] and [`SHIFT + '>'] Now in DeviceMode, pages device pages.
 * Changed [`SHIFT + JogWheel`] Now in DeviceMode, pages device pages.
 * Changed [`SHIFT + JogWheel`] Now in PresetMode, pages device presets.
