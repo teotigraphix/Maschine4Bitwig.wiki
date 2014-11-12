@@ -1,4 +1,5 @@
 # 0.1.4 [alpha]
+* Fixed pressing [`SCENE`] in SceneView now consistently stops/plays slots regardless of the track's RecArm, will not start recording.
 * Added [`D + NAVIGATE`] initial prototype of second shift and Navigate view.
   * 1 > Undo, 2 > Redo, 5 > Quantize, 9 > Clear/Delete (just prototyping for now)
 * Fixed AccentMode, [`ENCODER9`] sets fixed accent value and [`F8`] toggles fixed accent on/off.
