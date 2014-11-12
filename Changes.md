@@ -1,4 +1,6 @@
 # 0.1.4 [alpha]
+* Added [`D + NAVIGATE`] initial prototype of second shift and Navigate view.
+  * 1 > Undo, 2 > Redo, 5 > Quantize, 9 > Clear/Delete (just prototyping for now)
 * Fixed AccentMode, [`ENCODER9`] sets fixed accent value and [`F8`] toggles fixed accent on/off.
 * Fixed MK1 JogWheel, confirmed. Missing internal jogwheel call.
 * Added Studio [`STEP_MODE`], MK1, MK2 [`STEP`] StepSequencerView first prototype.
