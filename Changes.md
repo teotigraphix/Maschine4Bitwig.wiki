@@ -1,4 +1,6 @@
 # 0.1.4 [alpha]
+* Added [`F4`] In TrackMode, toggles monitor.
+* Added [`F8`] In TrackMode, Enhanced with dual top row display toggle to switch between button and knob labels.
 - Fixed StepSequencerView step layout to mirror Maschine's bottom to top layout.
 - Added [`SCENE + PAD1-16`] In SceneView, creates an empty clip, buggy, need to get index of selected clip (acts like New right now).
 * Fixed pressing [`SCENE`] in SceneView now consistently stops/plays slots regardless of the track's RecArm, will not start recording.
