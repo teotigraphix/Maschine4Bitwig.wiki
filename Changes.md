@@ -1,4 +1,6 @@
 # 0.1.4 [alpha]
+* Added [`F1-F8`] In VolumeMode, toggles track mute.
+* Added [`SELECT + F1-F8`] In VolumeMode, selects the track.
 * Added [`F4`] In TrackMode, toggles monitor.
 * Added [`F8`] In TrackMode, Enhanced with dual top row display toggle to switch between button and knob labels.
 - Fixed StepSequencerView step layout to mirror Maschine's bottom to top layout.
