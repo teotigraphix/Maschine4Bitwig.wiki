@@ -1,4 +1,5 @@
 # 0.1.4 [alpha]
+* Added [D + SELECT] TrackView and TrackViewMode to select, prototype idea.
 * Added [`F1-F8`] In VolumeMode, toggles track mute.
 * Added [`SELECT + F1-F8`] In VolumeMode, selects the track.
 * Added [`F4`] In TrackMode, toggles monitor.
