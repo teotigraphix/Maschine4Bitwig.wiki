@@ -7,8 +7,8 @@
 * Added [`SELECT + F1-F8`] In VolumeMode, selects the track.
 * Added [`F4`] In TrackMode, toggles monitor.
 * Added [`F8`] In TrackMode, Enhanced with dual top row display toggle to switch between button and knob labels.
-- Fixed StepSequencerView step layout to mirror Maschine's bottom to top layout.
-- Added [`SCENE + PAD1-16`] In SceneView, creates an empty clip, buggy, need to get index of selected clip (acts like New right now).
+* Fixed StepSequencerView step layout to mirror Maschine's bottom to top layout.
+* Added [`SCENE + PAD1-16`] In SceneView, creates an empty clip, buggy, need to get index of selected clip (acts like New right now).
 * Fixed pressing [`SCENE`] in SceneView now consistently stops/plays slots regardless of the track's RecArm, will not start recording.
 * Added [`D + NAVIGATE`] initial prototype of second shift and Navigate view.
   * 1 > Undo, 2 > Redo, 5 > Quantize, 9 > Clear/Delete (just prototyping for now)
