@@ -1,5 +1,6 @@
 # 0.1.4 [alpha]
-* Fixed [`Browse`] should work in all Device bank modes Issue #11 
+* Added [`SCENE`] toggle between Clip and Scene launcher (currently a scene HAS TO BE NAMED to show up, exists observer doesn't fire), limit of 16 until bank paging is enabled.
+* Fixed [`BROWSE`] should work in all Device bank modes Issue #11 
 * Fixed Switch device [`SELECT`] to [`D + SELECT`] Issue #15 
 * Added [`D + SELECT`] TrackView and TrackViewMode to select, prototype idea.
 * Added [`F1-F8`] In VolumeMode, toggles track mute.
