@@ -1,4 +1,7 @@
 # 0.1.4 [alpha]
+* Changed [`PAD_MODE`] now toggled between PlayView and DrumView.
+* Added [`MUTE`] In DrumView, toggles the channel's mute.
+* Added [`SOLO`] In DrumView, toggles the channel's solo.
 * Updated [`SCENE`] and [`PATTERN`] for scene or clip trigger view.
   * Long press updates the display with scenes or clip names.
 * Added [`SCENE`] toggle between Clip and Scene launcher (currently a scene HAS TO BE NAMED to show up, exists observer doesn't fire), limit of 16 until bank paging is enabled.
