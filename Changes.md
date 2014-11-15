@@ -1,4 +1,6 @@
 # 0.1.4 [alpha]
+* Updated DrumView colors, dim and playing to bright.
+* Updated DrumView mute and solo state colors to mirror Maschine style lights dim/bright.
 * Changed [`PAD_MODE`] now toggled between PlayView and DrumView.
 * Added [`MUTE`] In DrumView, toggles the channel's mute.
 * Added [`SOLO`] In DrumView, toggles the channel's solo.
