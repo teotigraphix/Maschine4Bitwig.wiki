@@ -19,11 +19,10 @@ Since the **Shift** button on Maschine is low level and not accessible to send/r
 
 ## BROWSE
 
-* [`BROWSE`] Selects StepSequencerView.
-* [`SHIFT + BROWSE`] Toggles the Bitwig Studio browser panel visibility.
+If the controller is a DeviceBankMode (Device, Common, Envelope, Direct, Macro, Modulation, User) activates PresetMode.
 
-If the controller is an a DeviceBankMode (Device, Common, Envelope, Direct, Macro, Modulation, User)
-* [`BROWSE`] Selects Presetmode for browsing and selecting device presets, pressing [`BROWSE`] again will select the last mode edited.
+* [`BROWSE`] Selects PresetMode for browsing and selecting device presets, pressing [`BROWSE`] again will select the last mode edited.
+* [`SHIFT + BROWSE`] Toggles the Bitwig Studio browser panel visibility.
 
 ## SAMPLING
 
