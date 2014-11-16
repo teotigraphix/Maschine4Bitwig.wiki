@@ -180,8 +180,30 @@ The [`ERASE`] button is also used in other contexts, see the Erase page for more
 
 ## NAVIGATE
 
-* [`NAVIGATE press`] Enters controller mode selection where selecting the corrisponding [`PAD1-16`] selects the active mode.
+* [`NAVIGATE press`] Enters controller mode selection where selecting the corresponding [`PAD1-16`] selects the active mode.
 * [`NAVIGATE release`] Activates the selected mode.
+
+16 Modes by pressing [`Navigate`] and hold, select the Pad to select the mode;
+Modes
+
+* [`PAD1`] **Device** - Uses the 8 encoders for parameter values.
+* [`PAD2`] **Track** - Adjust the selected Track Volume, Pan, Cross Fader.
+* [`PAD3`] **Scales** - Adjust the current Scale, current Key, whether chromatic or inkey (F8)
+   to change top key (C, G, D, A, E, B) press (F2 - F7) for the bottom keys, press [SHIFT + F2-F7]
+  * **NOTE** I need to hook up the knobs for these changes, coming soon.
+* [`PAD4`] **Frame** - Switch between Bitwig's UI elements Arrange, Mix, Edit, Note edit, Automation, Device, Mixer, Full screen; Toggles - Markers, Sequencer follow, Track height, Clip Launcher, Crossfade, FX, I/O and Large meters
+* [`PAD5`] **Clip** - Adjust the currently selected clip's Play start, Play end, Loop start, Loop end, Loop on/off, shuffle and accent percentage.
+* [`PAD6`] **Accent** - Set the accent of the pads.
+* [`PAD7`] **Scale Layout** Change to 4th, 3rd layouts etc (Push like)
+* [`PAD8`] **Cross Fade** Switch from A, Both, B settings.
+* [`PAD9`] **Send 1** -  Adjust the current bank's 8 track send 1.
+* [`PAD10`] **Send 2** -  Adjust the current bank's 8 track send 2.
+* [`PAD11`] **Send 3** -  Adjust the current bank's 8 track send 3.
+* [`PAD12`] **Send 4** -  Adjust the current bank's 8 track send 4.
+* [`PAD13`] **Master** - Adjust Master track's Volume and Pan
+* [`PAD14`] **Volume** - Adjust the current bank's 8 track volumes.
+* [`PAD15`] **Pan** -  Adjust the current bank's 8 track pans.
+* [`PAD16`] **Groove** - Adjust Global Groove Shuffle rate, Shuffle amount, Accent rate, Accent amount, Global percentage, enable/disable global groove.
 
 ## DUPLICATE
 
