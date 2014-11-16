@@ -41,7 +41,7 @@ In Bitwig Studio **ARRANGE** layout;
 * [`AUTO`] Toggles the Arranger write automation.
 * [`SHIFT + AUTO`] Toggles the Clip Launcher write automation.
 
-In Bitwig Studio **MIX** or **EDIT* layout;
+In Bitwig Studio **MIX** or **EDIT** layout;
 
 * [`AUTO`] Toggles the Clip Launcher write automation.
 * [`SHIFT + AUTO`] Toggles the Arranger write automation.
@@ -234,7 +234,7 @@ Context sensitive selection, with track names on controller display.
 
 * [`SOLO press`] Toggles the selected drum channel's solo state.
 
-[MUTE]
+## MUTE
 
 * [`MUTE press`]
   * Light Blue pad indicates the selected track.
