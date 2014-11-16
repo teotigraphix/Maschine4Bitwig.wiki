@@ -4,6 +4,7 @@ Since the **Shift** button on Maschine is low level and not accessible to send/r
 
 * Studio = [`ENTER`]
 * MK2 = [`ENTER`]
+* MK1 = [`A`]
 * MikroMK2 = [`MAIN`]
 
 # Main Section
