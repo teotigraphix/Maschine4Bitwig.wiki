@@ -15,7 +15,7 @@ Since the **Shift** button on Maschine is low level and not accessible to send/r
 
 ## STEP
 
-* [`CONTROL`] Selects StepSequencerView.
+* [`STEP`] Selects StepSequencerView.
 
 ## BROWSE
 
