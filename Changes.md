@@ -1,4 +1,10 @@
-# 0.1.4 [alpha]
+# 0.1.5 [alpha]
+* N/A.
+
+# 0.1.4 [11-16-2014]
+* Created new function list that is **stable** and applies to all 4 Maschine controllers.
+  * https://github.com/teotigraphix/Maschine4Bitwig/wiki/General-Function-Definitions
+* Changed [`NAVIGATE`] layout to be consistent with Maschine's bottom to top pad layout.
 * Updated DrumView colors, dim and playing to bright.
 * Updated DrumView mute and solo state colors to mirror Maschine style lights dim/bright.
 * Changed [`PAD_MODE`] now toggled between PlayView and DrumView.
