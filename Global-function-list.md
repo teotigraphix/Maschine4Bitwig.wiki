@@ -1,4 +1,6 @@
-**NOTE: I am not updating this page until more stable, look at the Changes Wiki page to see all the new functions added.**
+**NOTE: THIS PAGE IS OUTDATED AND WILL BE DELETED SEE;**
+
+https://github.com/teotigraphix/Maschine4Bitwig/wiki/General-Function-Definitions
 
 # Shift Assignments
 
