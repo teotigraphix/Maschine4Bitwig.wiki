@@ -37,14 +37,15 @@ If the controller is a DeviceBankMode (Device, Common, Envelope, Direct, Macro, 
 Toggles automation write mode.
 
 In Bitwig Studio **ARRANGE** layout;
+
 * [`AUTO`] Toggles the Arranger write automation.
 * [`SHIFT + AUTO`] Toggles the Clip Launcher write automation.
 
 In Bitwig Studio **MIX** or **EDIT* layout;
+
 * [`AUTO`] Toggles the Clip Launcher write automation.
 * [`SHIFT + AUTO`] Toggles the Arranger write automation.
-
-* ['SELECT + AUTO`] Resets automation overrides.
+* [`SELECT + AUTO`] Resets automation overrides.
 
 ## F1-F8 Buttons
 
