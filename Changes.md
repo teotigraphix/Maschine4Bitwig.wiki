@@ -1,5 +1,5 @@
 # 0.1.5 [alpha]
-* N/A.
+* Fixed DrumView mute/solo views need cleared not mappings Issue #17
 
 # 0.1.4 [11-16-2014]
 * Created new function list that is **stable** and applies to all 4 Maschine controllers.
