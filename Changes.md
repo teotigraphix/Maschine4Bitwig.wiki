@@ -1,4 +1,6 @@
 # 0.1.5 [alpha]
+* Added Auto button to be aware of panel layout Issue #23
+* Added Create temp Mode for Tempo display as editing Issue #20 
 * Fixed DrumView mute/solo views need cleared not mappings Issue #17
 
 # 0.1.4 [11-16-2014]
