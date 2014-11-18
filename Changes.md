@@ -1,4 +1,5 @@
 # 0.1.5 [alpha]
+* Added [`SAMPLING longpress`] Active's FrameMode to toggle Edit, Automation, Device and Mixer panels. 
 * [`STEP/_MODE`] improvements, arrow keys [`F`], [`G`] now page the edit grid in the clip.
 * Added Coming from [`STEP/_MODE`], pressing [`PAD_MODE`] automatically activates DrumView.
 * Added Auto button to be aware of panel layout Issue #23
