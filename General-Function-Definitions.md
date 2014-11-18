@@ -27,6 +27,7 @@ If the controller is a DeviceBankMode (Device, Common, Envelope, Direct, Macro, 
 ## SAMPLING
 
 * [`SAMPLING`] Toggles between the 3 Bitiwg Studio layouts, **ARRANGE**, **EDIT** and **MIX**.
+* [`SAMPLING longpress`] Active's FrameMode to toggle **Edit**, **Automation**, **Device** and **Mixer** panels. 
 
 ## ALL
 
