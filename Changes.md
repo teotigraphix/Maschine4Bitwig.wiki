@@ -1,4 +1,5 @@
 # 0.1.5 [alpha]
+* Added Maschine style solo color/display for DrumView.
 * Added Maschine style Mute color/off for DrumView.
 * Fixed colors in Play and Drum views.
 * Fixed DrumView playing notes don't light pads Issue #25 
