@@ -1,4 +1,5 @@
 # 0.1.5 [alpha]
+* Added DrumChannelMode in DrumView [MUTE], [SOLO] press to display channel names on controller(current bank of 16) when muting or soloing drum channels.
 * Added Maschine style solo color/display for DrumView.
 * Added Maschine style Mute color/off for DrumView.
 * Fixed colors in Play and Drum views.
