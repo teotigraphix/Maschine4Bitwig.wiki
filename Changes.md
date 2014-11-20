@@ -1,4 +1,5 @@
 # 0.1.5 [alpha]
+* Fixed colors in Play and Drum views.
 * Fixed DrumView playing notes don't light pads Issue #25 
 * Fixed DrumView selection when changing tracks.
 * Added [`SAMPLING longpress`] Active's FrameMode to toggle Edit, Automation, Device and Mixer panels. 
