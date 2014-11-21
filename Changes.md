@@ -1,4 +1,6 @@
 # 0.1.5 [alpha]
+* Added Fixed length project config Issue #34
+  * Clips created with [`PATTERN + PAD1-16`] will use this value for clip length.
 * Change restart and stop to [`D + PLAY`].
 * Added [`ERASE + PAD1-16`] In ClipTriggerMode, removes the selected clip from the scene.
 * Added [`PATTERN + PAD1-16`] In ClipTriggerMode, creates a new clip without playing or recording.
