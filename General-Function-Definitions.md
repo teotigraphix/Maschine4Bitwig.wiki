@@ -7,6 +7,13 @@ Since the **Shift** button on Maschine is low level and not accessible to send/r
 * MK1 = [`A`]
 * MikroMK2 = [`MAIN`]
 
+The Maschine script uses a second modifier referred to as the [`CTRL`] button in the documentation. This control button corresponds to the following;
+
+* Studio = [`D`]
+* MK2 = [`D`]
+* MK1 = [`D`]
+* MikroMK2 = [`CONTROL`]
+
 # Main Section
 
 ## CONTROL
@@ -65,7 +72,7 @@ In Bitwig Studio **MIX** or **EDIT** layout;
 ## NOTE_REPEAT
 
 * [`NOTE_REPEAT`] N/A.
-* [`SHIFT + NOTE_REPEAT`] Engages Bitwog Studio's native tap tempo function.
+* [`SHIFT + NOTE_REPEAT`] Engages Bitwig Studio's native tap tempo function.
 
 ##  SWING
 
@@ -121,7 +128,7 @@ In Views [`SCENE`], [`PATTERN`].
 When the transport is stopped, calling this function starts transport playback, otherwise the transport is first stopped and the playback is restarted from the last play-start position.
 
 * [`RESTART`] Restarts the transport.
-* [`SELECT + RESTART`] Rewinds the transport play head to 0 and stops the transport.
+* [`CTRL + RESTART`] Rewinds the transport play head to 0 and stops the transport.
 * [`SHIFT + RESTART`] Toggles the enabled state of the arranger loop in Bitwig Studio.
 
 ## Transport < >
