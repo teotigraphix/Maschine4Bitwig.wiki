@@ -1,6 +1,7 @@
 # 0.1.5 [alpha]
-* Added [ERASE + PAD1-16] In ClipTriggerMode, removes the selected clip from the scene.
-* Added [PATTERN + PAD1-16] In ClipTriggerMode, creates a new clip without playing or recording.
+* Change restart and stop to [`D + PLAY`].
+* Added [`ERASE + PAD1-16`] In ClipTriggerMode, removes the selected clip from the scene.
+* Added [`PATTERN + PAD1-16`] In ClipTriggerMode, creates a new clip without playing or recording.
 * Added DrumChannelMode in DrumView [`MUTE`], [`SOLO`] press to display channel names on controller(current bank of 16) when muting or soloing drum channels.
 * Added Maschine style [`SOLO`]color/display for DrumView.
 * Added Maschine style [`MUTE`]color/off for DrumView.
