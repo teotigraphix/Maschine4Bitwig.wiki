@@ -1,4 +1,5 @@
 # 0.1.5 [alpha]
+* Added; MK1 [`JOG2 turn`] Tempo 1 beat increments, [`A + JOG2 turn`] Temp in 100th increments.
 * Added Fixed length project config Issue #34
   * Clips created with [`PATTERN + PAD1-16`] will use this value for clip length.
 * Change restart and stop to [`D + PLAY`].
