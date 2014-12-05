@@ -1,4 +1,8 @@
 # 0.1.5 [alpha]
+* Fixed Realign pads for [`Solo`]/[`Mute`] and display Issue #47
+  * Change Blue Monitor to Orange
+  * Change Green Mute to Orange
+  * Change mute behavior to mirror Bitwig mute button selection
 * Fixed Scales mode, use knobs to switch between keys Issue #43
   * Slowed down scales knob paging
 * Added MK1 [`JOG2 turn`] Tempo 1 beat increments, [`A + JOG2 turn`] Temp in 100th increments.
