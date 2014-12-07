@@ -1,4 +1,5 @@
 # 0.1.5 [alpha]
+* Fixed ScalesLayoutMode(NAVIGATE + PAD7) [`F5`] will correctly use sequential layout of all 16 pads.
 * Fixed Realign pads for [`Solo`]/[`Mute`] and display Issue #47
   * Change Blue Monitor to Orange
   * Change Green Mute to Orange
