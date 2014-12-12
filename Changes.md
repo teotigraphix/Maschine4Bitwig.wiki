@@ -1,5 +1,6 @@
 # 0.1.6 [alpha]
-*  Impl Studio touch reset #50, [`ERASE + F1-F8`] in DeviceMode resets default parameter value.
+* Impl [`SAMPLING longpress + F4`] or FrameMode, Add show VST window toggle Issue #40
+* Impl Studio touch reset #50, [`ERASE + F1-F8`] in DeviceMode resets default parameter value.
 
 # 0.1.5 [12-07-2014]
 * Fixed ScalesLayoutMode(NAVIGATE + PAD7) [`F5`] will correctly use sequential layout of all 16 pads.
