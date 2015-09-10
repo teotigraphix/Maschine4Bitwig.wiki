@@ -1,4 +1,4 @@
-**Note:** Currently as of 11-05-2014, Bitwig Studio 1.1 beta is required to run these scripts, once 1.1 is released version 1.1+ will work.
+**Note:** Currently as of 09-10-2015, Bitwig Studio 1.2 - 7+ beta is required to run these scripts, once 1.2 is released version 1.2+ will work.
 
 **Note** As these scripts are in alpha, it's important every time you install a new version, update the Controller Editor template. This message will be removed once all templates are stable.
 
