@@ -1,4 +1,4 @@
-# 0.5 Beta 1.2 - 7
+# 0.5 Beta 1.2 - 7 (09-10-2015)
 * Fixed #53 - Scale Layout default is Sequt^ all pads are used in PlayMode. 
 
 # 0.1.6 [alpha]
