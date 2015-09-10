@@ -1,6 +1,10 @@
+# 0.5 Beta 1.2 - 7
+* Fixed #53 - Scale Layout default is Sequt^ all pads are used in PlayMode. 
+
 # 0.1.6 [alpha]
 * Impl [`SAMPLING longpress + F4`] or FrameMode, Add show VST window toggle Issue #40
 * Impl Studio touch reset #50, [`ERASE + F1-F8`] in DeviceMode resets default parameter value.
+* NEVER RELEASED (Closed).
 
 # 0.1.5 [12-07-2014]
 * Fixed ScalesLayoutMode(NAVIGATE + PAD7) [`F5`] will correctly use sequential layout of all 16 pads.
